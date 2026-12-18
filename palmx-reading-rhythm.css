@@ -1,0 +1,50 @@
+/* A paced reading sequence, using the existing PalmX palette and source media. */
+.reading-intro{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(32px,6vw,90px);align-items:center;padding:60px 0 64px;border-bottom:1px solid var(--line)}
+.reading-intro-label{font-size:14px;color:var(--purple);margin-bottom:18px}
+.reading-intro h2{font-size:clamp(28px,3vw,40px);line-height:1.5;letter-spacing:-.035em;font-weight:550;max-width:17em;text-wrap:balance}
+.reading-intro-copy>p:last-child{margin-top:20px;font-size:16px;line-height:1.85;color:var(--muted);max-width:34em}
+.reading-route{list-style:none;padding:0;margin:0;display:grid;gap:0}
+.reading-route li+li{border-top:1px solid var(--line)}
+.reading-route a{display:grid;grid-template-columns:100px minmax(0,1fr);align-items:baseline;gap:18px;padding:17px 0}
+.reading-route strong{font-size:17px;font-weight:550}
+.reading-route span{font-size:14px;line-height:1.8;color:var(--muted)}
+.reading-direct{display:inline-flex;margin-top:24px;color:var(--purple);font-size:14px;text-decoration:underline;text-underline-offset:5px}
+.reading-rhythm .project-process{margin-top:0}
+.reading-rhythm .project-process>#research{margin-top:0;padding-top:56px;border-top:0}
+.reading-rhythm .process-chapter{margin-top:88px;padding-top:46px;scroll-margin-top:28px}
+.reading-rhythm .chapter-name{margin-bottom:24px;font-size:14px}
+.reading-rhythm .research-hero h2,.reading-rhythm #architecture>h2,.reading-rhythm #interaction>h2{font-size:clamp(32px,3.6vw,46px);font-weight:550;line-height:1.4;letter-spacing:-.035em}
+.reading-rhythm .research-hero{gap:clamp(32px,8vw,110px);padding-bottom:18px}
+.reading-rhythm .research-hero-copy>p{margin-top:22px}
+.reading-rhythm .research-hero figure{width:300px}
+.reading-rhythm .research-counts{margin-top:28px;padding-top:22px}
+.reading-rhythm .research-block{margin-top:42px}
+.reading-rhythm .research-evidence-row{margin-top:46px}
+.reading-rhythm .research-takeaway{margin-top:32px;font-size:20px;line-height:1.85}
+.reading-rhythm .loop-entry{margin:64px 0 0;padding:40px;gap:42px;scroll-margin-top:28px}
+.reading-rhythm .loop-entry h2{font-size:clamp(28px,2.8vw,37px);line-height:1.45;max-width:15em}
+.reading-rhythm .loop-entry-copy>p:not(.loop-kicker){font-size:16px}
+.reading-rhythm .loop-entry-meta{font-size:13px;margin:18px 0 28px}
+.reading-rhythm .loop-entry-shot{box-shadow:none}
+.reading-rhythm #architecture{border-top:0;padding-top:0;margin-top:88px}
+.reading-rhythm #architecture>.ia-map{margin-top:30px}
+.reading-rhythm .reading-evidence-heading{margin:34px 0 16px;font-size:17px;font-weight:550;color:var(--muted)}
+.reading-rhythm .ia-evidence-grid{margin-top:0}
+.reading-rhythm .loop-bridge{margin-top:32px;background:transparent;padding:18px 0;border-top:1px solid var(--line);border-radius:0}
+.reading-rhythm #ai-native{margin-top:48px;padding-top:36px}
+.reading-rhythm #ai-native .chapter-name{margin-bottom:14px}
+.reading-rhythm #interaction>.chapter-lead{margin:18px 0 28px;max-width:42em}
+
+
+
+
+
+
+
+.reading-rhythm #delivery,.reading-rhythm #other-works{margin-top:60px;padding-top:32px}
+.reading-rhythm #delivery>h2,.reading-rhythm #other-works>h2{font-size:30px}
+@media(max-width:1000px){.reading-intro{gap:32px}.reading-route a{grid-template-columns:85px 1fr;gap:12px}.reading-route strong{font-size:16px}.reading-rhythm .loop-entry{padding:30px;gap:26px}}
+@media(max-width:760px){.reading-intro{grid-template-columns:1fr;padding:34px 0 38px;gap:28px}.reading-intro-label{margin-bottom:12px}.reading-intro h2{font-size:28px;max-width:none}.reading-intro-copy>p:last-child{font-size:15px;margin-top:16px}.reading-route a{padding:14px 0;grid-template-columns:88px 1fr}.reading-route strong{font-size:16px}.reading-route span{font-size:14px}.reading-direct{font-size:14px;margin-top:18px}.reading-rhythm .project-process>#research{padding-top:38px}.reading-rhythm .process-chapter{margin-top:58px;padding-top:30px}.reading-rhythm .chapter-name{margin-bottom:18px}.reading-rhythm .research-hero h2,.reading-rhythm #architecture>h2,.reading-rhythm #interaction>h2{font-size:31px}.reading-rhythm .research-hero{gap:26px}.reading-rhythm .research-hero-copy>p{margin-top:16px}.reading-rhythm .research-hero figure{width:260px}.reading-rhythm .research-block{margin-top:32px}.reading-rhythm .research-evidence-row{margin-top:34px}.reading-rhythm .research-takeaway{font-size:17px;margin-top:26px}.reading-rhythm .loop-entry{margin-top:40px;padding:24px;gap:24px}.reading-rhythm .loop-entry h2{font-size:27px}.reading-rhythm .loop-entry-copy>p:not(.loop-kicker){font-size:15px}.reading-rhythm .loop-entry-meta{font-size:12px;margin-bottom:22px}.reading-rhythm #architecture{margin-top:54px}.reading-rhythm .reading-evidence-heading{font-size:16px;margin-top:28px}.reading-rhythm #ai-native{margin-top:34px;padding-top:28px}.reading-rhythm #delivery,.reading-rhythm #other-works{margin-top:44px;padding-top:28px}.reading-rhythm #delivery>h2,.reading-rhythm #other-works>h2{font-size:27px}}
+
+/* Keep the three peer work items equal and show the complete field photo. */
+.reading-rhythm .interaction-photo-preview img{object-fit:contain}

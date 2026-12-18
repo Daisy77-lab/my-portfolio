@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
+<script data-case-handoff>(()=>{try{const value=JSON.parse(sessionStorage.getItem('palmx-case-context-v1'));const route=location.pathname.replace(/\/+$/,'').split('/').at(-1).replace(/\.html$/,'');const params=new URLSearchParams(location.search);if(value && Date.now()-value.time<86400000 && ['overview','evidence','decision','validation'].includes(value.context) && ((route==='palmx-case-preflight' && params.get('entry')===value.context) || (route==='palmx' && (params.get('sheet')==='1' || history.state?.palmxCasePane))))document.documentElement.dataset.caseTransition=value.context;}catch{}addEventListener('pagereveal',event=>{if(event.viewTransition && matchMedia('(prefers-reduced-motion:reduce)').matches)event.viewTransition.skipTransition();});})();</script>
 <script>(() => {
   const requested = new URLSearchParams(location.search).get('lang');
   let saved;
@@ -11,7 +12,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Daisy Li 在 PalmX 的产品工作：从用户研究、信息架构与 AI-native 方案，到三端体验优化和 AI 辅助交付。">
 <meta name="theme-color" content="#f3f5f3"><title>PalmX G1 Hybrid — Daisy Li 产品经理作品集</title>
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="bundles/palmx.5a0ac0f35c.css">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="bundles/palmx.ca76e41336.css">
 
 
 
@@ -19,7 +20,7 @@
 
 
 
-<script src="bundles/common.b7468c6e71.js" defer></script><script src="bundles/palmx.e41e439431.js" defer></script>
+<script src="bundles/common.c81506d8e1.js" defer></script><script src="bundles/palmx.5456215fe7.js" defer></script>
 
 
 
@@ -33,7 +34,7 @@
 <a class="skip-link" href="#main">跳到主要内容</a>
 <header class="header"><a class="wordmark" href="index.html" aria-label="lidaiyu 首页">li<span class="wordmark-dot">d</span>aiyu<span class="brand-star" aria-hidden="true">✳</span></a><nav aria-label="主要导航"><a href="index.html#work">工作经历</a><a href="#process">项目过程</a><a href="#responsibilities">我的贡献</a><a class="nav-contact" href="index.html#contact">聊聊机会 <span aria-hidden="true">↗</span></a></nav><button class="menu-toggle" aria-label="打开导航" aria-expanded="false" aria-controls="mobile-nav"><span></span><span></span></button><nav id="mobile-nav" class="mobile-nav" hidden aria-label="移动导航"><a href="index.html#work">工作经历</a><a href="#process">项目过程</a><a href="#responsibilities">我的贡献</a><a href="index.html#contact">聊聊机会</a></nav></header>
 <main id="main">
-<article class="section wrap palmx-overview" id="work" aria-labelledby="project-title">
+<article class="section wrap palmx-overview reading-rhythm" id="work" aria-labelledby="project-title">
   <div class="overview-meta">
     <a class="project-home-link" href="index.html"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M19 12H5m7-7-7 7 7 7"/></svg><span>返回个人主页</span></a>
     <span>2026.03 – 至今</span>
@@ -51,15 +52,16 @@
     </figure>
   </header>
 
+
+
+
+
+<section class="reading-intro" id="pain-loop-cases" aria-labelledby="reading-thread-title">
+ <div class="reading-intro-copy"><p class="reading-intro-label">项目主线</p><h2 id="reading-thread-title">把复杂的加工逻辑，变成清晰、可控的操作。</h2><p>从现场观察出发，梳理三端分工，再把软件流程带到机台旁验证。下面按这条主线展开我的工作。</p></div>
+ <div><ol class="reading-route"><li><a href="#research"><strong>理解问题</strong><span>用户在加工过程中，究竟卡在哪里？</span></a></li><li><a href="#architecture"><strong>组织方案</strong><span>PC、HMI 与 App 应该怎样分工？</span></a></li><li><a href="#interaction"><strong>走到机台</strong><span>软件里的流程，能否对应真实操作？</span></a></li></ol><a class="reading-direct" href="palmx-case-preflight.html" data-case-entry data-case-peek="overview" id="case-intro-entry">预览痛点闭环案例</a></div>
+</section>
   <section class="project-process" id="process" aria-label="项目过程">
-    <nav class="process-index" aria-label="PalmX 项目过程目录">
-      <a href="#research"><span>01</span>需求调研</a>
-      <a href="#architecture"><span>02</span>产品信息架构</a>
-      <a href="#ai-native"><span>03</span>AI-native 方案</a>
-      <a href="#interaction"><span>04</span>人机交互优化</a>
-      <a href="#delivery"><span>05</span>AI 辅助交付</a>
-      <a href="#other-works"><span>06</span>Other works</a>
-    </nav>
+
 
     <section class="process-chapter" id="research" aria-labelledby="research-title">
       <p class="chapter-name">01 · 需求调研</p>
@@ -81,6 +83,7 @@
           <figure><button class="research-photo" data-image-index="10" aria-label="放大查看工业 CNC 控制台操作"><img alt="车间内在工业 CNC 控制台旁操作与观察" width="1350" height="1800" loading="lazy" src="assets/research/industrial-console-preview-76941d1152.webp" data-full-src="assets/research/industrial-console.webp" decoding="async"></button><figcaption>工业 CNC · 现场操作</figcaption></figure>
           <figure><button class="research-photo" data-image-index="12" aria-label="放大查看工件找正"><img alt="观察百分表读数并调整工件位置" width="1350" height="1800" loading="lazy" src="assets/research/industrial-alignment-preview-af7219e424.webp" data-full-src="assets/research/industrial-alignment.webp" decoding="async"></button><figcaption>工业 CNC · 工件找正</figcaption></figure>
         </div>
+        <aside class="case-context-thread" id="case-research-context"><p>痛点闭环案例 · 承接这段调研</p><a href="palmx-case-preflight.html#case-problem" data-case-peek="evidence" id="case-research-entry">反复确认后，仍缺少“做对了”的反馈。<span>查看证据摘要</span></a></aside>
         <div class="research-inline-links"><a href="research/factory-diary.html" target="_blank" rel="noopener noreferrer">三天工厂实操日记</a><button data-image-index="7" aria-label="查看其他实操照片">更多实操照片</button></div>
       </section>
 
@@ -116,26 +119,11 @@
     </section>
 
 
+
+
     <section class="process-chapter" id="architecture" aria-labelledby="architecture-title">
       <p class="chapter-name">02 · 产品信息架构</p>
       <h2 id="architecture-title">从需求梳理，到三端分工。</h2>
-
-      <div class="ia-evidence-grid">
-        <figure class="ia-pool-evidence">
-          <figcaption><strong>动态需求池</strong><p>按场景明确优先级与终端归属。</p></figcaption>
-          <button type="button" class="ia-evidence-shot" data-image-index="28" aria-label="放大查看动态需求池截图">
-            <img alt="需求池节选：按痛点列出需求、优先级、所属终端与页面、来源和状态" width="1280" height="559" loading="lazy" src="assets/research/requirements-pool.webp" data-full-src="assets/research/requirements-pool.webp" decoding="async">
-            <span>放大查看 <span aria-hidden="true">＋</span></span>
-          </button>
-        </figure>
-        <figure class="ia-figjam-evidence">
-          <figcaption><strong>HMI 架构与任务流程 <span>FigJam</span></strong><p>从一级入口展开任务与操作流程。</p></figcaption>
-          <button type="button" class="ia-evidence-shot" data-image-index="29" aria-label="放大查看 HMI FigJam 信息架构">
-            <img alt="HMI FigJam 画布概览：导航与全局规则、项目选择、开始加工、原点核对和加工中流程" width="1174" height="510" loading="lazy" src="assets/research/hmi2-figjam-overview.webp" data-full-src="assets/research/hmi2-figjam-overview.webp" decoding="async">
-            <span>放大查看 <span aria-hidden="true">＋</span></span>
-          </button>
-        </figure>
-      </div>
 
       <figure class="ia-map" aria-labelledby="ia-map-title">
         <figcaption id="ia-map-title">三端架构方案</figcaption>
@@ -176,7 +164,28 @@
           <span><strong>App</strong> 查看状态与提醒</span>
         </div>
       </figure>
+<h3 class="reading-evidence-heading">形成三端分工的过程材料</h3>
+      <div class="ia-evidence-grid">
+        <figure class="ia-pool-evidence">
+          <figcaption><strong>动态需求池</strong><p>按场景明确优先级与终端归属。</p></figcaption>
+          <button type="button" class="ia-evidence-shot" data-image-index="28" aria-label="放大查看动态需求池截图">
+            <img alt="需求池节选：按痛点列出需求、优先级、所属终端与页面、来源和状态" width="1280" height="559" loading="lazy" src="assets/research/requirements-pool.webp" data-full-src="assets/research/requirements-pool.webp" decoding="async">
+            <span>放大查看 <span aria-hidden="true">＋</span></span>
+          </button>
+        </figure>
+        <figure class="ia-figjam-evidence">
+          <figcaption><strong>HMI 架构与任务流程 <span>FigJam</span></strong><p>从一级入口展开任务与操作流程。</p></figcaption>
+          <button type="button" class="ia-evidence-shot" data-image-index="29" aria-label="放大查看 HMI FigJam 信息架构">
+            <img alt="HMI FigJam 画布概览：导航与全局规则、项目选择、开始加工、原点核对和加工中流程" width="1174" height="510" loading="lazy" src="assets/research/hmi2-figjam-overview.webp" data-full-src="assets/research/hmi2-figjam-overview.webp" decoding="async">
+            <span>放大查看 <span aria-hidden="true">＋</span></span>
+          </button>
+        </figure>
+      </div>
+
+
     </section>
+
+<div class="loop-bridge" id="case-flow-link"><span>把现场确认留在 HMI，带来了哪些取舍？</span><a href="palmx-case-preflight.html#case-decisions" data-case-peek="decision" id="case-architecture-entry">查看取舍摘要</a></div>
 
     <section class="process-chapter" id="ai-native" aria-labelledby="ai-native-title">
       <p class="chapter-name">03 · AI-native 产品方案</p>
@@ -228,6 +237,8 @@
         </article>
       </div>
     </section>
+
+<aside class="case-context-thread" id="case-validation-context"><p>痛点闭环案例 · 接着看验证</p><a href="palmx-case-preflight.html#case-validation" data-case-peek="validation" id="case-validation-entry">流程可以演示了，用户效果验证到哪里？<span>查看验证摘要</span></a></aside>
 
     <section class="process-chapter" id="delivery" aria-labelledby="delivery-title">
       <p class="chapter-name">05 · AI 辅助交付</p>
@@ -367,4 +378,5 @@
 </article>
 </main>
 <footer class="footer wrap"><span>© 2026 lidaiyu</span><span>产品判断 · 体验设计 · AI 协作</span><a href="#main">回到顶部 ↑</a></footer>
-<dialog id="image-viewer" aria-label="项目图片查看器"><div class="viewer-toolbar"><span id="viewer-caption"></span><button class="viewer-close" aria-label="关闭图片">关闭 ×</button></div><div class="viewer-body"><img id="viewer-image" alt=""></div><div class="viewer-controls"><button id="viewer-prev" aria-label="上一张图片">← 上一张</button><span id="viewer-count"></span><button id="viewer-next" aria-label="下一张图片">下一张 →</button><button id="viewer-zoom" aria-pressed="false">放大原图</button></div></dialog></body></html>
+<dialog id="image-viewer" aria-label="项目图片查看器"><div class="viewer-toolbar"><span id="viewer-caption"></span><button class="viewer-close" aria-label="关闭图片">关闭 ×</button></div><div class="viewer-body"><img id="viewer-image" alt=""></div><div class="viewer-controls"><button id="viewer-prev" aria-label="上一张图片">← 上一张</button><span id="viewer-count"></span><button id="viewer-next" aria-label="下一张图片">下一张 →</button><button id="viewer-zoom" aria-pressed="false">放大原图</button></div></dialog><dialog class="case-sheet" id="palmx-case-sheet" aria-labelledby="case-sheet-title" aria-describedby="case-sheet-origin"><header class="case-sheet-header"><div><p>痛点闭环案例</p><span id="case-sheet-origin" data-sheet-origin></span></div><button class="case-sheet-close" type="button" data-sheet-close aria-label="关闭案例摘要，继续阅读总览">×</button></header><div class="case-sheet-body"><h2 id="case-sheet-title">加工前检查与刀具核对</h2><figure class="case-sheet-visual"><div class="case-sheet-image-wrap"><img data-sheet-image alt="" decoding="async"></div><figcaption data-sheet-caption></figcaption></figure><h3 class="case-sheet-focus-title" data-sheet-focus-title></h3><dl class="case-sheet-points"><div data-sheet-point><dt></dt><dd></dd></div><div data-sheet-point><dt></dt><dd></dd></div><div data-sheet-point><dt></dt><dd></dd></div></dl></div><footer class="case-sheet-footer"><p data-sheet-start></p><a class="button dark" href="palmx-case-preflight.html" data-sheet-full>阅读完整痛点闭环案例</a></footer></dialog>
+</body></html>

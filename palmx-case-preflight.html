@@ -1,0 +1,67 @@
+<!doctype html><html lang="zh-CN"><head>
+<script data-case-handoff>(()=>{try{const value=JSON.parse(sessionStorage.getItem('palmx-case-context-v1'));const route=location.pathname.replace(/\/+$/,'').split('/').at(-1).replace(/\.html$/,'');const params=new URLSearchParams(location.search);if(value && Date.now()-value.time<86400000 && ['overview','evidence','decision','validation'].includes(value.context) && ((route==='palmx-case-preflight' && params.get('entry')===value.context) || (route==='palmx' && (params.get('sheet')==='1' || history.state?.palmxCasePane))))document.documentElement.dataset.caseTransition=value.context;}catch{}addEventListener('pagereveal',event=>{if(event.viewTransition && matchMedia('(prefers-reduced-motion:reduce)').matches)event.viewTransition.skipTransition();});})();</script>
+<script>(() => {
+  const requested = new URLSearchParams(location.search).get('lang');
+  let saved;
+  try { saved = localStorage.getItem('lidaiyu-portfolio-language'); } catch {}
+  document.documentElement.lang = (requested === 'en' || (requested !== 'zh' && saved === 'en')) ? 'en' : 'zh-CN';
+})();
+</script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="从一手实操证据出发，解读 PalmX 刀具核对方案的取舍与当前验证边界。">
+<meta name="theme-color" content="#f3f5f3"><title>加工前，怎样确认已经准备好？ — PalmX 痛点闭环案例</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="bundles/palmx.ca76e41336.css">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script src="bundles/common.c81506d8e1.js" defer></script><script src="bundles/palmx.5456215fe7.js" defer></script></head><body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+<header class="header"><a class="wordmark" href="index.html" aria-label="lidaiyu 首页">li<span class="wordmark-dot">d</span>aiyu<span class="brand-star" aria-hidden="true">✳</span></a><nav aria-label="主要导航"><a href="index.html#work">工作经历</a><a href="palmx.html#process">项目过程</a><a href="palmx.html#responsibilities">我的贡献</a><a class="nav-contact" href="index.html#contact">聊聊机会 <span aria-hidden="true">↗</span></a></nav><button class="menu-toggle" aria-label="打开导航" aria-expanded="false" aria-controls="mobile-nav"><span></span><span></span></button><nav id="mobile-nav" class="mobile-nav" hidden aria-label="移动导航"><a href="index.html#work">工作经历</a><a href="palmx.html#process">项目过程</a><a href="palmx.html#responsibilities">我的贡献</a><a href="index.html#contact">聊聊机会</a></nav></header>
+<main class="wrap loop-page case-deep" id="main">
+<div class="loop-breadcrumb"><a href="palmx.html#pain-loop-cases" data-case-return>← 返回项目总览</a><span>/</span><span>痛点闭环案例</span></div>
+<article id="case-top">
+ <header class="case-opening"><p class="loop-kicker">PalmX · 加工前检查与刀具核对</p><h1>开工前，用户凭什么确认已经准备好？</h1><p class="case-opening-lead">从工厂实操中“反复确认仍不踏实”的体验出发，聚焦一个具体判断：这次任务的要求，与眼前机台的状态，是否已经对得上。</p>
+ <div class="case-opening-meta"><span><strong>范围</strong>PC 任务准备至 HMI 现场确认</span><span><strong>我的工作</strong>需求规划、任务流程与交互原型</span></div>
+ <div class="case-opening-status"><strong>当前验证边界</strong><span>已有实操记录与连续原型；尚无可公开的漏检率、完成率与复测结果。</span></div>
+ </header>
+ <details class="case-mobile-map" id="case-mobile-reading"><summary>本篇阅读路线</summary><nav aria-label="移动案例目录"><a href="#case-problem">痛点证据</a><a href="#case-decisions">关键取舍</a><a href="#case-validation">验证结果</a></nav></details>
+ <div class="case-body"><nav class="loop-toc case-rail" aria-label="案例章节"><p>阅读路线</p><a href="#case-problem">痛点证据</a><a href="#case-decisions">关键取舍</a><a href="#case-validation">验证结果</a><a class="loop-toc-return" href="palmx.html#pain-loop-cases" data-case-return>← 返回项目总览</a></nav>
+ <div class="case-chapters">
+ <section class="case-chapter" id="case-problem"><p class="case-kicker">痛点证据 · 先看问题从哪里来</p><h2>反复确认了，为什么还是不踏实？</h2>
+ <div class="case-evidence"><div><blockquote>“确认完了心里还是不踏实，因为没有任何反馈告诉我‘你做对了’。”</blockquote><cite>本人三天工厂实操记录 · 2026.04.21 · 第一次亲手装刀</cite></div><figure class="case-evidence-photo"><button class="loop-shot" type="button" data-loop-image aria-label="放大工业 CNC 实操原始照片"><img src="assets/research/industrial-alignment-preview-af7219e424.webp" data-full-src="assets/research/industrial-alignment.webp" width="1350" height="1800" alt="工业 CNC 工件找正实操现场" decoding="async"></button><figcaption>工业 CNC 实操 · 研究起点，非 PalmX 测试结果</figcaption></figure></div>
+ <p class="case-source-note">证据类型：本人实操观察。它帮助提出设计问题，不能直接代表所有目标用户，也不能用作产品效果证明。</p>
+ <details class="case-disclosure" id="case-records"><summary>查看原始实操记录与具体困惑</summary><div class="case-disclosure-body"><div class="case-source-record"><blockquote>“T 码是刀库槽位，刀偏才是刀具的‘身份’。我之前把两者混为一谈了。”</blockquote><cite>DAY 01 · 装刀与刀具概念</cite></div><div class="case-source-record"><blockquote>“刀头一碰工件，我下意识手一抖往反方向拧，坐标立刻就错。”</blockquote><cite>DAY 02 · 寻边操作</cite></div><p>这些记录提示：术语理解、现场反馈与下一步判断，需要放在同一条任务线上考虑。</p><p><a class="loop-source" href="research/factory-diary.html" target="_blank" rel="noopener noreferrer">阅读完整三天工厂实操日记</a></p></div></details>
+ <div class="case-insight"><p>由记录提出的设计问题</p><div class="case-insight-line"><span>文件准备好了</span><i aria-hidden="true">≠</i><strong>现场已经准备好</strong></div><p class="case-paragraph">需要把“项目要求什么”“机台现在有什么”和“人还需要确认什么”连接起来。桌面支架任务，就是检视这段交接的具体载体。</p></div>
+ </section>
+ <section class="case-chapter" id="case-decisions"><p class="case-kicker">关键取舍 · 把判断放到同一张图里</p><h2>减少跨页记忆，同时承担同屏信息更多的代价。</h2><p class="case-paragraph">现有方案采用“机台刀具 / 所需刀具”并排核对。重点是让用户比较现场现状与任务需求，而不仅是读完一张刀具清单。</p>
+ <div class="case-tradeoff"><div><span class="case-tradeoff-label">较少信息</span><h3>只展示所需刀具</h3><p>界面更简洁，但用户仍需要到其他位置查看机台现状，再记住差异。</p></div><div class="case-selected"><span class="case-tradeoff-label">现有原型采用</span><h3>需求与现状并排核对</h3><p>把比较放在同一视野；代价是在 7 英寸屏幕上增加信息密度，需要验证规格与差异是否仍易于辨认。</p></div></div>
+ <p class="case-tradeoff-note">以上是基于现有原型的取舍解读；历史方案对比与决策记录尚待补充，不作为 A/B 测试结论。</p>
+ <div class="case-focus-story" data-focus-story data-focus="required"><figure class="case-focus-visual"><div class="case-focus-frame"><button class="loop-shot" type="button" data-loop-image aria-label="放大刀具核对原始界面"><img src="assets/palmx-hmi-tool-review.webp" width="1024" height="600" alt="原始 HMI：左侧机台刀具，右侧所需刀具，右上角启动入口" loading="lazy"></button><span class="case-focus-marker" aria-hidden="true"></span></div><figcaption class="case-focus-caption" data-focus-caption aria-live="polite">项目要求：右侧列出本次任务所需的六把刀具。</figcaption><p class="case-focus-original">原始 UI 未重绘 · 标注仅用于阅读定位 · 点击界面查看原图</p></figure><div class="case-focus-steps"><section class="case-focus-step" data-focus-step="required" data-active="true" data-caption="项目要求：右侧列出本次任务所需的六把刀具。"><h3>先看任务需要什么。</h3><p>任务所需刀具在右侧，保留刀号、类型与规格。核对的起点，是把这次任务的要求摆在用户面前。</p><button type="button">在原图中定位</button></section><section class="case-focus-step" data-focus-step="machine" data-active="false" data-caption="机台现状：左侧展示已装载刀具，与任务要求并排核对。"><h3>再对照机台实际有什么。</h3><p>机台刀具在左侧，与所需刀具并排呈现。预期减少跨页记忆的负担；是否减少遗漏，需要用实际任务验证。</p><button type="button">在原图中定位</button></section><section class="case-focus-step" data-focus-step="start" data-active="false" data-caption="现场确认：启动入口位于 HMI，文件下发不等于完成现场检查。"><h3>核对之后，仍在机台前确认开工。</h3><p>启动入口保留在 HMI。文件准备、任务下发与现场确认是不同环节；未确认或不匹配时如何拦截，还需补充规则与验证记录。</p><button type="button">在原图中定位</button></section></div></div>
+ <div class="case-boundary"><h3>另一条边界：现场确认，留在机台旁。</h3><p class="case-paragraph">PC 承接加工准备，HMI 承接机旁检查与启动。这个分工把装夹、定位等物理动作留在现场；是否有效降低误操作，还需要验证。</p><p style="margin-top:18px"><a class="loop-source" href="palmx.html#architecture" data-overview-section>返回总览，查看完整三端分工</a></p></div>
+ <details class="case-disclosure" id="case-flow"><summary>展开完整任务流程与项目详情</summary><div class="case-disclosure-body"><ol class="loop-flow"><li><span>01 · PC</span><h3>任务准备</h3><p>补充毛坯、原点与刀具信息。</p></li><li><span>02 · HMI</span><h3>查看项目</h3><p>确认工件、材料与所需刀具。</p></li><li><span>03 · HMI</span><h3>刀具核对</h3><p>对照项目所需与机台现有。</p></li><li><span>04 · HMI</span><h3>机旁检查</h3><p>完成装夹、定位与原点检查。</p></li><li><span>05 · HMI</span><h3>现场启动</h3><p>确认准备条件后进入加工。</p></li></ol><figure class="loop-figure"><button class="loop-shot" type="button" data-loop-image aria-label="放大项目详情原图"><img src="assets/palmx-hmi-project.webp" width="2048" height="1222" loading="lazy" alt="HMI 项目详情：桌面支架、材料与所需刀具"></button><figcaption>任务载体 · 桌面支架 · 项目详情原型</figcaption></figure></div></details>
+ </section>
+ <section class="case-chapter" id="case-validation"><p class="case-kicker">验证结果 · 证据支持到哪里，结论写到哪里</p><h2>流程原型可以演示，用户效果还不能下结论。</h2>
+ <div class="case-verdict"><p>当前可核验的结果</p><h3><span>开工前检查已有连续原型。</span><span>是否减少遗漏，仍待实测。</span></h3><p>原型覆盖刀具准备、装夹确认、加工进度与完成取件。它说明方案可以被演示，不等于已经证明用户能更快、更安全地独立完成任务。</p></div>
+ <dl class="case-results-list"><div><dt>准备、确认与执行是否串联？</dt><dd><strong>已有连续交互原型</strong>可查看完整演示，核对流程覆盖范围。</dd></div><div><dt>是否减少刀具核对遗漏？</dt><dd class="case-pending"><strong>暂无对应实测结论</strong>需要同一任务中的漏检、求助与纠错记录。</dd></div><div><dt>7 英寸屏幕上是否能独立完成？</dt><dd class="case-pending"><strong>暂无完成率与复测数据</strong>需要记录规格辨认、差异处理、完成时长与修改后的复测。</dd></div></dl>
+ <figure class="case-validation-media"><video controls playsinline preload="none" poster="assets/palmx-hmi-workflow-poster.webp" data-src="assets/palmx-hmi-workflow-web.mp4" aria-label="HMI 加工引导原型演示"></video><figcaption>原型演示 · 可检视流程覆盖，不作为用户测试录像</figcaption></figure>
+ <details class="case-disclosure" id="case-validation-plan"><summary>查看下一轮验证需要补齐的证据</summary><div class="case-disclosure-body"><div class="case-next-validation"><h3>围绕同一个桌面支架任务验证</h3><ul><li>记录用户能否独立完成，以及在哪一步求助。</li><li>设置刀具不匹配场景，观察是否发现并正确处理。</li><li>把发现对应到具体修改，再用同一任务复测。</li></ul></div></div></details>
+ </section>
+ </div></div>
+</article>
+<section class="loop-next"><div><h2>回到 PalmX 项目全貌</h2><p>继续查看调研、三端架构、界面与交付，恢复上次的阅读位置。</p></div><a class="button dark" href="palmx.html#pain-loop-cases" data-case-return>← 返回项目总览</a></section>
+</main>
+<dialog class="loop-viewer" aria-label="原始界面预览"><div class="loop-viewer-bar"><span data-loop-caption></span><button type="button">关闭 ×</button></div><img alt=""></dialog>
+</body></html>
